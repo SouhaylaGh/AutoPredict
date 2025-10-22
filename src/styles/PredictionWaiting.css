@@ -1,0 +1,40 @@
+.prediction-card {
+  border: 2px dashed #ddd;
+  border-radius: 10px;
+  background: #fff;
+  padding: 40px 20px;
+  width: 370px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #333;
+  
+}
+
+.icon-container {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px auto;
+  background: #f3f1ee;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  font-size: 24px;
+  color: #666;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.4;
+}

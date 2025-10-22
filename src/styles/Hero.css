@@ -1,0 +1,120 @@
+/* Hero.css */
+.hero {
+  background-color: #f8f6f3;
+  padding: 120px 20px;   /* espaces haut et bas */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;  
+  
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: -70px;
+}
+
+.hero-title {
+  font-family: 'Inter', 'Poppins', Arial, sans-serif;  /* police moderne */
+  font-size: 6rem;     /* grande taille */
+  font-weight: 300;      /* texte léger */
+  color: #111;
+  margin-bottom: 20px;
+  line-height: 1.2;
+ 
+}
+
+.hero-title span {
+  font-weight: 500;   /* mettre en gras le mot "voitures" */
+}
+
+.hero-subtitle {
+  max-width: 650px;
+  margin: 0 auto 40px;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #555;
+  line-height: 1.6;
+  font-family: 'Inter', 'Poppins', Arial, sans-serif;
+}
+
+.hero-button {
+  background-color: #111;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: 'Inter', 'Poppins', Arial, sans-serif;
+}
+
+.hero-button:hover {
+  background-color: #333;
+}
+
+/*------------------------------*/
+.slider {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.5s ease-in-out;
+  display: flex;
+  align-items: flex-end;
+}
+
+.overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  color: #fff;
+  padding: 20px;
+  width: 100%;
+}
+
+.estimation {
+  font-size: 0.9rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 5px 0 0;
+}
+
+.indicators {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 25px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: #fff;
+  width: 35px;
+}
+

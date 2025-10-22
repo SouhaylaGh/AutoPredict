@@ -1,0 +1,277 @@
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 420px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  margin-left: 70px;
+}
+
+.form-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.vehicle-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #666;
+}
+
+.submit-btn {
+  background: #707070;
+  color: #fff;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #555;
+}
+/*-------------------*/
+.vehicle-section {
+  display: flex;
+  justify-content: space-between; /* espace entre les deux blocs */
+  align-items: flex-start; /* aligne en haut */
+  gap: 40px; /* espace entre le formulaire et PredictionWaiting */
+ 
+}
+
+.form-container {
+  flex: 1; /* prend la moitié gauche */
+  max-width: 500px;
+}
+
+.prediction-container {
+  flex: 1; /* prend la moitié droite */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*-----------------*/
+.vehicle-page {
+  background-color: #faf8f4; /* couleur douce comme sur ton image */
+  min-height: 100vh;
+  padding: 40px 80px;
+}
+
+/* --- En-tête de la page --- */
+.page-header {
+  text-align: center;
+  margin-bottom: 5px;
+  
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: #6b6b6b;
+  margin-top: 8px;
+}
+
+/*---------------------------------*/
+
+/* Effet de flou pendant le chargement */
+.blur-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 9;
+}
+
+/* Trois points animés */
+.dots-loader {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dots-loader span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #007bff;
+  animation: bounce 0.6s infinite alternate;
+}
+
+.dots-loader span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dots-loader span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  to {
+    opacity: 0.3;
+    transform: translateY(-10px);
+  }
+}
+
+/* Conteneur du résultat centré */
+.result-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  z-index: 20;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  opacity: 0;
+  animation: fadeInZoom 0.6s ease forwards;
+}
+
+/* Animation d’apparition du résultat */
+@keyframes fadeInZoom {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* === Effet de flou de fond quand le résultat s'affiche === */
+.vehicle-page.blur-active {
+  filter: blur(5px);
+  pointer-events: none;
+  user-select: none;
+  transition: filter 0.3s ease;
+}
+
+/* === Résultat centré en mode carte === */
+.result-container {
+  position: fixed;
+  top: 53%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  padding: 2rem;
+  animation: fadeIn 0.4s ease forwards;
+}
+
+/* === Animation d’apparition du résultat === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* === Overlay pendant le chargement === */
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+/* === Animation des trois points === */
+.dots-loader {
+  display: flex;
+  gap: 8px;
+}
+
+.dots-loader span {
+  width: 12px;
+  height: 12px;
+  background: #333;
+  border-radius: 50%;
+  animation: bounce 1s infinite ease-in-out;
+}
+
+.dots-loader span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dots-loader span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+
+

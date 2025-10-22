@@ -1,0 +1,14 @@
+/* Supprime marges et padding par défaut du navigateur */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Évite tout débordement horizontal */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #f8f6f3; /* même couleur de ton hero */
+}
+

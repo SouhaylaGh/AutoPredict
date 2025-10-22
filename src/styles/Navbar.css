@@ -1,0 +1,51 @@
+/* Style de la barre */
+.navbar {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 97%;           /* Prend toute la largeur */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: oklch(.98 .005 85);
+  border-bottom: 1px solid #eaeaea;
+  font-family: Arial, sans-serif;
+  z-index: 1000; 
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  margin-left: 70px;
+}
+
+.navbar-logo:hover{
+  color: #555;
+}
+
+/* Liste des liens */
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  margin-right: 110px;
+  padding: 0;
+}
+
+/* Liens */
+.navbar-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+/* Effet hover */
+.navbar-links a:hover {
+  color: #000;
+}
+
